@@ -1240,7 +1240,7 @@ async function submitEnrollment(){
   if(!exam){status.textContent='Please select an exam.';status.style.display='block';return;}
   btn.disabled=true;btn.textContent='Sending...';status.style.display='none';
   try{
-    const resp=await fetch('https://formsubmit.co/ajax/sushantkr878@gmail.com',{
+    const resp=await fetch('https://formsubmit.co/ajax/ujjwalraz4@gmail.com',{
       method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
       body:JSON.stringify({name,phone,exam,mode:mode||'Not specified',_subject:`🎯 Demo Booking: ${name} | ${exam}`,_template:'table',_captcha:'false'})
     });
